@@ -1,0 +1,128 @@
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #f4f7fb; /* Solid white background */
+  border-bottom: 1px solid rgba(11, 27, 45, 0.1);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* optional subtle shadow */
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Replace the text logo with image logo */
+.brand-logo-img {
+  height: 45px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+/* Optional hover effect */
+.brand-logo-img:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.nav-link:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.nav-link.active {
+  color: var(--text);
+  border-bottom: 4px solid var(--accent-2);
+}
+
+/* Header Buttons */
+.header-cta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.theme-toggle {
+  border: 0;
+  background: var(--card);
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--text);
+  transition: all 0.3s ease;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Button Style */
+.btn {
+  background: #ffbf4d;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 160, 80, 0.3);
+}
+
+/* 🌓 Dark Mode Adjustments */
+body.dark-theme .site-header {
+  background-color: #0b0b0b;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .nav-link {
+  color: #cbd5e1;
+}
+
+body.dark-theme .nav-link.active {
+  color: #38bdf8;
+}
+
+/* In dark mode, invert logo colors for visibility */
+body.dark-theme .brand-logo-img {
+  filter: brightness(0) invert(1);
+}

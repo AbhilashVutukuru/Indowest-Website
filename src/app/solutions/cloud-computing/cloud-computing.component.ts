@@ -6,5 +6,8 @@ import { Component } from '@angular/core';
   styleUrls: ['./cloud-computing.component.css']
 })
 export class CloudComputingComponent {
-
+  scrollToTop(event: MouseEvent): void {
+    event.preventDefault(); // Prevent default anchor behavior
+    window.scrollTo({ top: 0, behavior: 'smooth' }); // Smooth scroll to top
+  }
 }

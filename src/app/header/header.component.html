@@ -1,49 +1,22 @@
-<div class="fullbody header">
-    <div class="fullpage">
-        <div class="logo">
-            <a href="index.html"><img src="assets/logo.png" alt=""></a>
-        </div>
-        <div class="micon"><i class="fa fa-bars"></i></div>
-        <div class="mcnt">
-            <a href="tel:+91 40 29802489"><i class="fa fa-phone"></i></a>
-            <a href="mailto:info@indowestunited.com"><i class="fas fa-envelope"></i></a>
-        </div>
-        <div class="menu_nav">
-            <div class="mclose">Close<i class="fa fa-times"></i></div>
-            <ul class="menu">
-                <li><a routerLink="/home" class="active">Home</a></li>
-                <li><a href="javascript:;">About Us</a>
-                    <ul>
-                        <li><a routerLink="/about-indowest">About Indowest</a></li>
-                        <li><a routerLink="/why-choose-us">Why Choose Us?</a></li>
-                        <li><a routerLink="/our-work-process">Our Work Process</a></li>
-                    </ul>
-                </li>
-                <li><a href="javascript:void(0)" class="">Services</a>
-                    <ul>
-                        <li><a routerLink="it-consulting">IT Consulting</a></li>
-                        <li><a routerLink="software-development">Software Development</a></li>
-                        <li><a routerLink="mobile-app-development">Mobile App Development</a></li>
-                        <li><a routerLink="web-development">Web Development</a></li>
-                        <li><a routerLink="quality-assurance">Quality Assurance</a></li>
-                        <li><a routerLink="staff-augmentation">Staff Augmentation</a></li>
-                    </ul>
-                </li>
-                <li><a href="javascript:void(0)" class="">Solutions</a>
-                    <ul>
-                        <li><a routerLink="bigdata-and-analytics">Big Data and Analytics</a></li>
-                        <li><a routerLink="artificial-intelligence">Artificial Intelligence</a></li>
-                        <li><a routerLink="cloud-computing">Cloud Computing</a></li>
-                        <li><a routerLink="enterprise-solutions">Enterprise Solutions</a></li>
-                        <li><a routerLink="internet-of-things">Internet Of Things</a></li>
-                        <li><a routerLink="blockchain">Blockchain</a></li>
-                    </ul>
-                </li>
-                <li><a routerLink="technologies">Technologies</a></li>
-                <li><a routerLink="contact">Contact Us</a></li>
-                <li><a href="tel:+91 40 29802489"><i class="fa fa-phone"></i></a></li>
-                <li><a href="mailto:info@indowestunited.com"><i class="fa-regular fa-envelope"></i></a></li>
-            </ul>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img src="./assets/logo.png" alt="Indowest United" class="brand-logo-img" />
     </div>
-</div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="home">Home</a>
+      <a class="nav-link" href="enterprise-solutions">About</a>
+      <a class="nav-link" href="technologies">Services</a>
+      <a class="nav-link" href="mobile-app-development">How We Work</a>
+      <a class="nav-link" href="quality-assurance">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+     <button class="theme-toggle" (click)="toggleTheme()">
+  {{ (themeService.isDarkMode$ | async) ? '☀️' : '🌙' }}
+</button>
+      <a class="btn primary" href="quality-assurance">Get in Touch</a>
+    </div>
+  </div>
+</header>

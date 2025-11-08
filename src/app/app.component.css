@@ -1,0 +1,11 @@
+#hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+#hero h2 {
+  font-size: 24px;
+  font-weight: 300;
+}
+.section-title h2 {
+  font-weight: 600;
+}

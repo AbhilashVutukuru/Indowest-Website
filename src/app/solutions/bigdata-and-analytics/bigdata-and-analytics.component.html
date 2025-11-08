@@ -1,157 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Data and Analytics - Indowest United</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        /* Reset and Base Styles */
+       
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #ffffff;
+            overflow-x: hidden;
+            margin-top: 76px;
+        }
 
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
 
-    <!-- <div class="fullbody header">
-        <div class="fullpage">
-            <div class="logo">
-                <a href="index.html"><img src="assets/logo.png" alt=""></a>
-            </div>
-            <div class="micon"><i class="fa fa-bars"></i></div>
-            <div class="mcnt">
-                <a href="tel:+91 40 29802489"><i class="fa fa-phone"></i></a>
-                <a href="mailto:info@indowestunited.com"><i class="fa fa-envelope-o"></i></a>
-            </div>
-            <div class="menu_nav">
-                <div class="mclose">Close<i class="fa fa-times"></i></div>
-                <ul class="menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="javascript:;">About Us</a>
-                        <ul>
-                            <li><a href="about.html">About Indowest</a></li>
-                            <li><a href="why-choose-us.html">Why Choose Us?</a></li>
-                            <li><a href="our-work-process.html">Our Work Process</a></li>
+        /* Breadcrumb Area */
+        .breadcumb-area {
+            background: linear-gradient(135deg, #0f1427 0%, #1a1f3a 100%);
+            padding: 60px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .breadcumb-area::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('/assets/solution2.jpg') center/cover;
+            opacity: 0.1;
+            
+        }
+
+        .breadcumb-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .breadcumb-content h4 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 20px;
+            background: white;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .breadcumb-content ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .breadcumb-content li {
+            color: #f8f9fa;
+            font-size: 1.1rem;
+        }
+
+        .breadcumb-content li a {
+            color: #f8f9fa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .breadcumb-content li a:hover {
+            color: #00d9ff;
+        }
+
+        .breadcumb-content li + li::before {
+            content: ">";
+            color: #ccc;
+            padding: 0 15px;
+        }
+
+        /* Main Content Area */
+        .about-area {
+            padding: 80px 0;
+            background: #ffffff;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+        }
+
+        .align-items-center {
+            align-items: center;
+        }
+
+        .col-lg-6 {
+            flex: 0 0 50%;
+            max-width: 50%;
+            padding: 0 15px;
+        }
+
+        /* Left Content */
+        .about-left {
+            position: relative;
+        }
+
+        .about-thumb img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .abour-award-box, .about-conuter-box {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .abour-award-box {
+            top: 20%;
+            left: -30px;
+        }
+
+        .about-conuter-box {
+            bottom: 20%;
+            right: -30px;
+        }
+
+        .about-award-icon, .about-counter-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #0066FF, #00D4FF);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-award-icon i, .about-counter-icon i {
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .about-award-content h4, .about-counter-content h4 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1a1f3a;
+            margin: 0;
+        }
+
+        .about-award-content p, .about-counter-content p {
+            color: #666;
+            margin: 0;
+        }
+
+        .about-counter-content {
+            display: flex;
+            align-items: baseline;
+            gap: 5px;
+        }
+
+        .about-counter-content span {
+            font-size: 1.2rem;
+            color: #0066FF;
+            font-weight: 600;
+        }
+
+        /* Right Content */
+        .abour-right {
+            padding-left: 30px;
+        }
+
+        .section-title {
+            margin-bottom: 30px;
+        }
+
+        .section-title h4 {
+            font-size: 1.2rem;
+            color: #0066FF;
+            font-weight: 600;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #1a1f3a;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .section-desc {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .about-list-item ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .about-list-item li {
+            padding: 10px 0;
+            font-size: 1.1rem;
+            color: #555;
+            display: flex;
+            align-items: center;
+        }
+
+        .about-list-item i {
+            color: #0066FF;
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .about-text {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #0066FF;
+        }
+
+        .about-number h4 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #0066FF;
+            margin: 0;
+        }
+
+        .about-text-content h4 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1a1f3a;
+            margin: 0 0 5px 0;
+        }
+
+        .about-text-content p {
+            color: #666;
+            margin: 0;
+        }
+
+        .about-company {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: linear-gradient(135deg, #f8fafc, #ffffff);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 1px solid #e2e8f0;
+        }
+
+        .about-company-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #0066FF, #00D4FF);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .about-company-desc p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #555;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .toptech-button {
+            display: inline-block;
+        }
+
+        .toptech-button a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #0066FF, #00D4FF);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .toptech-button a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 102, 255, 0.3);
+        }
+
+        /* Services Section */
+        .feature-area {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+        }
+
+        .margin-top {
+            margin-top: 0;
+        }
+
+        .single-feature-box {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 100%;
+            border: 1px solid #f0f0f0;
+            margin-bottom: 30px;
+        }
+
+        .single-feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #0066FF, #00D4FF);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+
+        .feature-icon i {
+            color: white;
+            font-size: 2rem;
+        }
+
+        .feature-content h4 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1a1f3a;
+            margin-bottom: 15px;
+        }
+
+        .feature-content p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .col-lg-6 {
+                flex: 0 0 50%;
+                max-width: 50%;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .col-lg-6 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .abour-right {
+                padding-left: 0;
+                margin-top: 40px;
+            }
+            
+            .abour-award-box, .about-conuter-box {
+                position: static;
+                margin: 20px 0;
+            }
+            
+            .breadcumb-content h4 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .breadcumb-area {
+                padding: 80px 0 40px;
+            }
+            
+            .about-area, .feature-area {
+                padding: 60px 0;
+            }
+            
+            .breadcumb-content h4 {
+                font-size: 2rem;
+            }
+            
+            .section-title h1 {
+                font-size: 1.8rem;
+            }
+            
+            .single-feature-box {
+                padding: 30px 20px;
+                margin-bottom: 30px;
+            }
+            
+            .about-company {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .breadcumb-content h4 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h1 {
+                font-size: 1.6rem;
+            }
+            
+            .about-text {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .about-company {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .breadcumb-content ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .breadcumb-content li + li::before {
+                content: none;
+            }
+        }
+
+        /* Animation Classes */
+        .wow {
+            visibility: visible !important;
+        }
+
+        .fadeInUp {
+            animation: fadeInUp 1s ease-in-out;
+        }
+
+        .fadeInLeft {
+            animation: fadeInLeft 1s ease-in-out;
+        }
+
+        .fadeInRight {
+            animation: fadeInRight 1s ease-in-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translate3d(0, 40px, 0);
+            }
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translate3d(-40px, 0, 0);
+            }
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translate3d(40px, 0, 0);
+            }
+            to {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        /* Utility Classes for Animation Delays */
+        [data-wow-delay="0.1s"] { animation-delay: 0.1s; }
+        [data-wow-delay="0.2s"] { animation-delay: 0.2s; }
+        [data-wow-delay="0.3s"] { animation-delay: 0.3s; }
+        [data-wow-delay="0.4s"] { animation-delay: 0.4s; }
+        [data-wow-delay="0.5s"] { animation-delay: 0.5s; }
+        [data-wow-delay="0.6s"] { animation-delay: 0.6s; }
+        [data-wow-delay="0.7s"] { animation-delay: 0.7s; }
+        [data-wow-delay="0.8s"] { animation-delay: 0.8s; }
+    </style>
+</head>
+<body>
+    <!-- Breadcrumb Area -->
+    <div class="breadcumb-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcumb-content">
+                        <h4 class="animate__animated animate__fadeInDown">Big Data and Analytics</h4>
+                        <ul class="animate__animated animate__fadeInUp">
+                            <li><a href="index.html">Home</a></li>
+                            <li>&gt;</li>
+                            <li>Solutions</li>
+                            <li>&gt;</li>
+                            <li>Big Data and Analytics</li>
                         </ul>
-                    </li>
-                    <li><a href="javascript:void(0)">Services</a>
-                        <ul>
-                            <li><a href="IT-consulting.html">IT Consulting</a></li>
-                            <li><a href="software-development.html">Software Development</a></li>
-                            <li><a href="mobile-app-development.html">Mobile App Development</a></li>
-                            <li><a href="web-development.html">Web Development</a></li>
-                            <li><a href="quality-assurance.html">Quality Assurance</a></li>
-                            <li><a href="staff-augmentation.html">Staff Augmentation</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="javascript:void(0)" class="active">Solutions</a>
-                        <ul>
-                            <li><a href="bigdata-and-analytics.html">Big Data and Analytics</a></li>
-                            <li><a href="artificial-intelligence.html">Artificial Intelligence</a></li>
-                            <li><a href="cloud-computing.html">Cloud Computing</a></li>
-                            <li><a href="enterprise-solutions.html">Enterprise Solutions</a></li>
-                            <li><a href="internet-of-things.html">Internet Of Things</a></li>
-                            <li><a href="blockchain.html">Blockchain</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="technologies.html">Technologies</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                    <li><a href="tel:+91 40 29802489"><i class="fa fa-phone"></i></a></li>
-                    <li><a href="mailto:info@indowestunited.com"><i class="fa-regular fa-envelope"></i></a></li>
-                </ul>
-            </div>
-        </div>
-    </div> -->
-    <div class="fullbody mtop"></div>
-    <div class="fullbody innerbanner">
-        <div class="fullbody ib_txt">
-            <div class="fullpage">
-                <h1>Big Data and Analytics</h1>
-                <ul class="fullbody breads">
-                    <li><a href="index.html"><i class="fa fa-home"></i>Home</a></li>
-                    <li><a href="javascript:;">Solutions</a></li>
-                    <li><a href="javascript:;">Big Data and Analytics</a></li>
-                </ul>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
-    <div class="fullbody page">
-        <div class="fullpage">
-            <div class="fullbody">
-                <div class="pageTxt page_ul">
-                    <img src="./assets/solution1.jpg" alt="">
-                    <p>Your enterprise has immense data resources. To capitalize on them, you need more than standard reporting systems. Given the mix of structured and unstructured information, effective analysis now relies on powerful business intelligence and analytics, integrating the data into new business processes.</p>
-                    <p>Indowest IT Solutions provides advanced Big Data and Analytics solutions, to rapidly provide insights on operations, customers and products. We support predictive analytics, real-time dashboards, master data management and more.</p>
-                    <h3>DATA SCIENCE SERVICES</h3>
-                    <p><b>Business Intelligence & Analytics</b></p>
-                    <p>We can help you to significantly increase the effectiveness and capabilities of your BI (Business Intelligence) reporting; minimize IT support costs and improve user experience, by giving more power to business users, and creating interactive reports with deeper competitive insight, meaningful dashboards, and scorecards.</p>
-                    <p><b>Enterprise Data Warehousing</b></p>
-                    <p>Our enterprise data warehousing service provides your business with data for consolidated views across your company and visibility across business units. With several years’ knowledge and experience, we eliminate all risks associated with new technology adoption.</p>
-                    <p><b>Big Data</b></p>
-                    <p>By addressing common Big Data technology challenges, such as scalability, performance, extensibility, and availability, we can help you achieve new opportunities for your business. We rely on proven architecture approaches (such as Lambda Architecture and Microservices) and best matching cost-effective technologies.</p>
-                    <p><b>Data Science</b></p>
-                    <p>Our Data Science group is focused on solving problems, finding hidden patterns, in both structured and a wide variety of unstructured types of data (such as social media content, textual data, images, audio and video streaming), and using distributed and massively parallel Big Data and Stream processing solutions, as well as high-performance GPU-accelerated computing concepts.</p>
-                    <p><b>Data Integration & Processing</b></p>
-                    <p>Cross-system data integration and consolidation are the most common challenges that organizations face when they implement enterprise-level information systems. Using event processing, massively parallel processing, and data distribution, we enable data consolidation from various sources including CRM, ERP, and other enterprise systems.</p>
-                </div>
-                <div class="pageNav">
-                    <div class="fullbody pageNavDiv">
-                        <ul class="fullbody">
-                            <li><a routerLink="/bigdata-and-analytics" class="active">Big Data and Analytics</a></li>
-                            <li><a routerLink="/artificial-intelligence">Artificial Intelligence</a></li>
-                            <li><a routerLink="/cloud-computing">Cloud Computing</a></li>
-                            <li><a routerLink="/enterprise-solutions">Enterprise Solutions</a></li>
-                            <li><a routerLink="/internet-of-things">Internet Of Things</a></li>
-                            <li><a routerLink="/blockchain">Blockchain</a></li>
-                        </ul>
+
+    <!-- Main Content Area -->
+    <div class="about-area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-left">
+                        <div class="about-thumb fadeInLeft">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Big Data Analytics">
+                        </div>
+                        <div class="abour-award-box fadeInUp" data-wow-delay="0.2s">
+                            <div class="about-award-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="about-award-content">
+                                <h4>Award Winning</h4>
+                                <p>Data Solutions</p>
+                            </div>
+                        </div>
+                        <div class="about-conuter-box fadeInUp" data-wow-delay="0.4s">
+                            <div class="about-counter-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="about-counter-content">
+                                <h4>283</h4>
+                                <span>K+</span>
+                                <p>Data Projects</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="fullbody pageNavDiv">
-                        <form action="" method="get" accept-charset="utf-8">
-                            <h3 class="fullbody">Send Enquiry</h3>
-                            <input type="text" name="" placeholder="Name">
-                            <input type="text" name="" placeholder="Phone">
-                            <input type="text" name="" placeholder="Email">
-                            <input type="text" name="" placeholder="Subject">
-                            <textarea placeholder="Message"></textarea>
-                            <input type="submit" value="Send Message">
-                        </form>
+                </div>
+                <div class="col-lg-6">
+                    <div class="abour-right">
+                        <div class="section-title">
+                            <h4 class="fadeInUp">Data Solutions</h4>
+                            <h1 class="fadeInUp" data-wow-delay="0.2s">Advanced Big Data</h1>
+                            <h1 class="fadeInUp" data-wow-delay="0.3s">and Analytics Solutions</h1>
+                            <p class="section-desc fadeInUp" data-wow-delay="0.4s">
+                                Your enterprise has immense data resources. To capitalize on them, you need more than standard reporting systems. Given the mix of structured and unstructured information, effective analysis now relies on powerful business intelligence and analytics, integrating the data into new business processes.
+                            </p>
+                        </div>
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="about-list-item fadeInUp" data-wow-delay="0.5s">
+                                    <ul>
+                                        <li><i class="fas fa-check"></i>Business Intelligence</li>
+                                        <li><i class="fas fa-check"></i>Data Warehousing</li>
+                                        <li><i class="fas fa-check"></i>Predictive Analytics</li>
+                                        <li><i class="fas fa-check"></i>Real-time Dashboards</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6">
+                                <div class="about-text fadeInUp" data-wow-delay="0.6s">
+                                    <div class="about-number">
+                                        <h4>95%</h4>
+                                    </div>
+                                    <div class="about-text-content">
+                                        <h4>Data Accuracy</h4>
+                                        <p>Industry Leading</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-company fadeInUp" data-wow-delay="0.7s">
+                            <div class="about-company-icon">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="about-company-desc">
+                                <p>Indowest IT Solutions provides advanced Big Data and Analytics solutions to rapidly provide insights on operations, customers and products.</p>
+                            </div>
+                        </div>
+                        <div class="toptech-button fadeInUp" data-wow-delay="0.8s">
+                            <a href="contact.html">Get Started <i class="fas fa-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    
-    <!-- <footer class="fullbody">
-        <div class="fullpage">
-            <div class="fullbody footer">
-                <div class="fbox fabt wow fadeInLeft" data-wow-delay="0.1s">
-                    <h4 class="fullbody">About us</h4>
-                    <p>Indowest IT Solutions is a customer-focused information technology services company set up in partnership with a UK based company RDC offering innovative enterprise development and IT business consulting services. Indowest is actively helping clients to transform and address critical business issues by applying innovative technology solutions. With unparalleled experience and comprehensive solutions across verticals and business functions...<a href="about.html">[readmore]</a></p>
+
+    <!-- Services Section -->
+    <div class="feature-area">
+        <div class="container">
+            <div class="row margin-top">
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box fadeInUp">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Business Intelligence & Analytics</h4>
+                            <p>Increase effectiveness of BI reporting with interactive reports, meaningful dashboards, and competitive insights.</p>
+                        </div>
+                    </div>
+                </div>            
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box fadeInUp" data-wow-delay="0.2s">
+                        <div class="feature-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Enterprise Data Warehousing</h4>
+                            <p>Consolidated views across your company with proven architecture and risk-free implementation.</p>
+                        </div>
+                    </div>
+                </div>            
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box fadeInUp" data-wow-delay="0.4s">
+                        <div class="feature-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Big Data Solutions</h4>
+                            <p>Address scalability, performance, and availability challenges with cost-effective technologies.</p>
+                        </div>
+                    </div>
+                </div>            
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box fadeInUp" data-wow-delay="0.6s">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Data Science</h4>
+                            <p>Find hidden patterns in structured and unstructured data using advanced processing solutions.</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="fbox wow fadeInLeft" data-wow-delay="0.3s">
-                    <h4 class="fullbody">Services</h4>
-                    <ul class="fullbody">
-                        <li><a href="IT-consulting.html">IT Consulting</a></li>
-                        <li><a href="software-development.html">Software Development</a></li>
-                        <li><a href="mobile-app-development.html">Mobile App Development</a></li>
-                        <li><a href="web-development.html">Web Development</a></li>
-                        <li><a href="quality-assurance.html">Quality Assurance</a></li>
-                        <li><a href="staff-augmentation.html">Staff Augmentation</a></li>
-                    </ul>
-                </div>
-                <div class="fbox last wow fadeInLeft" data-wow-delay="0.5s">
-                    <h4 class="fullbody">Solutions</h4>
-                    <ul class="fullbody">
-                        <li><a href="bigdata-and-analytics.html">Big Data and Analytics</a></li>
-                        <li><a href="artificial-intelligence.html">Artificial Intelligence</a></li>
-                        <li><a href="cloud-computing.html">Cloud Computing</a></li>
-                        <li><a href="enterprise-solutions.html">Enterprise Solutions</a></li>
-                        <li><a href="internet-of-things.html">Internet Of Things</a></li>
-                        <li><a href="blockchain.html">Blockchain</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="fullbody copyrights">
-                <ul class="fullbody socail">
-                    <li><a href=""><i class="fab fa-facebook"></i></a></li>
-                    <li><a href=""><i class="fab fa-twitter"></i></a></li>
-                    <li><a href=""><i class="fab fa-linkedin"></i></a></li>
-                </ul>
-                <span class="fullbody">© 2019 IndoWest United, All Rights Reserved.</span>
             </div>
         </div>
-    </footer> -->
-    <a href="#top" class="scrollup"><img src="./assets/go-top.png" alt=""></a>
-    <script src="js/jquery-3.3.1.min.js" type="text/javascript"></script>
-    <script src="js/jquery-migrate-1.1.0.min.js" type="text/javascript"></script>
-    <script src="js/bootstrap.min.js" type="text/javascript"></script>
-    <script src="js/functions.js" type="text/javascript"></script>
+    </div>
 
+    <script>
+        // Simple animation trigger on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.fadeInUp, .fadeInLeft, .fadeInRight');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.visibility = 'visible';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            animatedElements.forEach(element => {
+                // Make elements visible initially
+                element.style.visibility = 'visible';
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>

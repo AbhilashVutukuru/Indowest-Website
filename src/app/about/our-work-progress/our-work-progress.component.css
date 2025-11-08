@@ -1,0 +1,99 @@
+/* our values */
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* Section Layout */
+.values-section {
+  padding: 60px 100px;
+}
+
+.values-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Left Image */
+.values-image {
+  flex: 1.1;
+}
+
+.values-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Right Content */
+.values-content {
+  flex: 1;
+}
+
+.values-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.values-content .intro {
+  font-size: 15px;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+/* Each Value */
+.value-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.icon {
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+/* Icon Colors */
+.icon.transparency {
+  color: #f4b400; /* Yellow */
+}
+
+.icon.collaboration {
+  color: #ea4335; /* Red */
+}
+
+.icon.innovation {
+  color: #34a853; /* Green */
+}
+
+.icon.reliability {
+  color: #4285f4; /* Blue */
+}
+
+/* Value Text */
+.value-text h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.value-text p {
+  font-size: 14.5px;
+  color: #444;
+  line-height: 1.7;
+}

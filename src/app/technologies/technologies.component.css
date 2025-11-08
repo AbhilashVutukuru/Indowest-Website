@@ -1,0 +1,398 @@
+
+/* Header Section */
+.services-header {
+padding: 30px 8% 50px 8%;
+  position: relative;
+  margin-bottom: 50px;
+  background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+  text-align: center;
+  color: #111;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border-radius: 999px;
+  padding: 8px 18px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.badge .year {
+  background: #ffb400;
+  color: #111;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.badge .tagline {
+  font-size: 13px;
+  color: #444;
+}
+
+.section-title {
+  font-size: 16px;
+  color: #666;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.services-content h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #01a6f0;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.services-content p {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.4;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.services-content p .highlight {
+  color: #062f92;
+}
+
+/* Services Cards Section */
+
+/* Services Section - Arcvik Style */
+.services-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.service-block {
+  display: flex;
+  align-items: center;
+  margin-bottom: 100px;
+  gap: 60px;
+}
+
+.service-block:last-child {
+  margin-bottom: 0;
+}
+
+.service-content {
+  flex: 1;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.service-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.service-icon.blue {
+  background: linear-gradient(135deg, #ffd24d, #ff9a56);
+}
+
+.service-icon.green {
+  background: #2e7d32;
+}
+
+.service-icon.orange {
+  background: #01a6f0;
+}
+
+.service-icon.purple {
+  background: #7b1fa2;
+}
+
+.service-icon.teal {
+  background: #00695c;
+}
+
+.service-icon.red {
+  background: #c62828;
+}
+
+.service-content h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.service-tagline {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2c5aa0;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.service-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.service-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.feature-tag {
+  background: #f1f5f9;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #2c5aa0;
+  font-weight: 500;
+}
+
+.service-image {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Industries Section */
+.industries-section {
+  padding: 80px 0;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.industries-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 50px;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 67px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.industry-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.industry-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.industry-item i {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.industry-item h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 100px 20px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tagline span {
+  background-color: #fff;
+  border-radius: 40px;
+  padding: 8px 18px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #36b7ff, #48e69b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-section p {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 20px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 60px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  width: 230px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card .icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.icon.blue { color: #1e90ff; }
+.icon.orange { color: #ff7a00; }
+.icon.green { color: #00b86b; }
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #111;
+}
+
+.stat-card p {
+  margin-top: 6px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.cta {
+  margin-top: 50px;
+}
+
+/* Our Story */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f8fafc;
+  color: #111;
+}
+
+.story-section {
+  padding: 0px 8%;
+  background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+}
+
+.story-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.story-left {
+  flex: 1.2;
+}
+
+.story-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.story-left p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.story-left .highlight {
+  color: #009dff;
+  font-weight: 500;
+}
+
+.story-right {
+  flex: 0.8;
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.info-card {
+  background: #009dff;
+  border-radius: 16px;
+  color: white;
+  padding: 40px 35px;
+  box-shadow: 0 8px 20px rgba(0, 157, 255, 0.2);
+  max-width: 500px;
+  text-align: center;
+}
+
+.icon-box {
+  background: #ff5b2e;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.info-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}

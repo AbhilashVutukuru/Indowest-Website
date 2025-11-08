@@ -18,8 +18,16 @@
     "@angular/platform-browser": "^16.0.0",
     "@angular/platform-browser-dynamic": "^16.0.0",
     "@angular/router": "^16.0.0",
+    "@emailjs/browser": "^4.4.1",
+    "@popperjs/core": "^2.11.8",
+    "animate.css": "^4.1.1",
+    "bootstrap": "^5.3.3",
+    "jquery": "^3.7.1",
+    "owl.carousel": "^2.3.4",
     "rxjs": "~7.8.0",
+    "themify-icons": "^1.0.0",
     "tslib": "^2.3.0",
+    "wowjs": "^1.1.3",
     "zone.js": "~0.13.0"
   },
   "devDependencies": {
@@ -27,12 +35,14 @@
     "@angular/cli": "~16.0.0",
     "@angular/compiler-cli": "^16.0.0",
     "@types/jasmine": "~4.3.0",
+    "css-loader": "^7.1.2",
     "jasmine-core": "~4.6.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.0.0",
+    "style-loader": "^4.0.0",
     "typescript": "~5.0.2"
   }
 }

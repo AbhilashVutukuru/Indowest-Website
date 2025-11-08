@@ -1,152 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indowest United - Software Excellence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+</head>
+<body data-theme="light">
+  <main>
+ 
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <span class="badge">INDIA BASED</span>
+          <h1 class="hero-title">
+            Building Digital Solutions.
+            <span class="gradient-word">Powering Global Success.</span>
+          </h1>
+<p class="hero-sub">
+        Your trusted offshore software development partner, delivering quality,
+        reliability, and innovation for businesses across the world.
+      </p>
+
+      <p class="hero-sub">
+        At IndoWest United, we transform ideas into scalable digital solutions. In partnership with UK-based ARCVIK Solutions Ltd, we offer software development, AI automation, and data engineering — combining technical excellence with cost-efficient delivery.
+      </p>
+
+      <!-- <ul class="hero-sub" style="margin-top: 10px; line-height: 1.8;">
+        <li>💻 <strong>Full-stack Development Expertise</strong> – .NET, Python, Angular, React, SQL Server, Azure</li>
+        <li>🌍 <strong>Trusted Global Collaboration</strong> – In partnership with ARCVIK (UK)</li>
+        <li>🤖 <strong>AI & Automation Solutions</strong> – Intelligent systems that simplify operations</li>
+        <li>👨‍💻 <strong>Scalable Offshore Teams</strong> – Dedicated developers, QA engineers, and data researchers</li>
+        <li>✅ <strong>Quality, Transparency & Accountability</strong> – Every project, every time</li>
+      </ul> -->
+
+      <!-- Let's Build Great Together Text -->
+      <h3 class="build-together-text" style="margin-top: 30px; margin-bottom: 20px; font-size: 24px; font-weight: 600; color: #01a6f0 !important; ">
+        Let's Build Something Great Together
+      </h3>
+
+      <!-- Get in Touch Button -->
+      <div class="hero-ctas" style="margin-top: 10px;">
+        <a href="quality-assurance" class="btn primary large">Get in Touch ➜</a>
+      </div>
+    </div>
 
 
+        <div class="orbit">
+  <ul class="orbit-wrap">
+    <li class="orbit-center">
+      <i class="orbit-center__icon fas fa-code"></i>
+    </li>
 
-   
-    <div class="fullbody mtop"></div>
-    <div class="fullbody homebanner">
-        <div id="home_banner" class="carousel slide" data-interval="5000" data-ride="carousel">
-            <div class="carousel-inner">
-                <div class="item active ">
-                    <img src="assets/slide1.jpg">
-                    <div class="banner_text">
-                        <h2>Global IT Solutions Provider</h2>
-                        <p>Grow your business by using emerging technologies to deliver high-performing, reliable and feature reach solutions.</p>
+    <li>
+      <ul class="ring-0">
+        <li><i class="orbit-icon fab fa-microsoft"></i></li>
+        <li><i class="orbit-icon fab fa-aws"></i></li>
+        <li><i class="orbit-icon fas fa-cloud"></i></li>
+        <li><i class="orbit-icon fas fa-database"></i></li>
+      </ul>
+    </li>
+
+    <li>
+      <ul class="ring-1">
+        <li><i class="orbit-icon fab fa-python"></i></li>
+        <li><i class="orbit-icon fab fa-js"></i></li>
+        <li><i class="orbit-icon fab fa-java"></i></li>
+      </ul>
+    </li>
+
+    <li>
+      <ul class="ring-2">
+        <li><i class="orbit-icon fab fa-react"></i></li>
+        <li><i class="orbit-icon fab fa-angular"></i></li>
+        <li><i class="orbit-icon fab fa-node-js"></i></li>
+        <li><i class="orbit-icon fab fa-php"></i></li>
+        <li><i class="orbit-icon fab fa-html5"></i></li>
+        <li><i class="orbit-icon fab fa-css3"></i></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+      </div>
+
+      <div class="stats-wrap">
+        <div class="stat-card">
+          <div class="stat-icon blue">🎯</div>
+          <div class="stat-content">
+            <div class="stat-number">24+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon orange">⚡</div>
+          <div class="stat-content">
+            <div class="stat-number">60%</div>
+            <div class="stat-label">Cost Savings</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon green">⏱</div>
+          <div class="stat-content">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Support</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     <!-- About Us -->
+<section class="about-section">
+  <div class="section-header">
+    <h2 class="section-title">About Us</h2>
+    <p>Your success, powered by innovation, expertise and care</p>
+  </div>
+
+  <div class="about-cards">
+    <div class="about-card">
+      <div class="icon-container">
+        <div class="icon icon-yellow">
+          <i class="fa-solid fa-lightbulb"></i>
+        </div>
+      </div>
+      <h3>Our Story</h3>
+      <p>
+        ARCVIK was founded 13 years ago in the UK, and is led by a dedicated software development expert with 25 years of proven, hands-on development expertise.
+      </p>
+      <div class="readmore">
+        <a [routerLink]="['/enterprise-solutions']" fragment="our-story">Read more →</a>
+      </div>
+    </div>
+
+    <div class="about-card">
+      <div class="icon-container">
+        <div class="icon icon-orange">
+          <i class="fa-solid fa-rocket"></i>
+        </div>
+      </div>
+      <h3>Our Mission</h3>
+      <p>
+        To deliver intelligent, AI-driven and cost-effective software solutions through UK-led expertise—with the option to scale through our trusted development teams in India.
+      </p>
+      <div class="readmore">
+        <a [routerLink]="['/enterprise-solutions']" fragment="our-mission">Read more →</a>
+      </div>
+    </div>
+
+    <div class="about-card">
+      <div class="icon-container">
+        <div class="icon icon-green">
+          <i class="fa-solid fa-eye"></i>
+        </div>
+      </div>
+      <h3>Our Vision</h3>
+      <p>
+        To be the most trusted UK software partner for businesses seeking long-term value, technical excellence, and flexible global delivery.
+      </p>
+      <div class="readmore">
+        <a [routerLink]="['/enterprise-solutions']" fragment="our-vision">Read more →</a>
+      </div>
+    </div>
+
+    <div class="about-card">
+      <div class="icon-container">
+        <div class="icon icon-blue">
+          <i class="fa-solid fa-gem"></i>
+        </div>
+      </div>
+      <h3>Our Values</h3>
+      <p>
+        Transparency, collaboration, innovation and reliability.
+      </p>
+      <div class="readmore">
+        <a [routerLink]="['/enterprise-solutions']" fragment="our-values">Read more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+     <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Services We Provide</h2>
+                <p class="section-subtitle">
+                    Indowest United offers an array of services to support your IT goals as you analyze, plan, and implement your strategies.
+                    Our broad range of technology services offers solutions from small to large projects and short to long-term durations.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Custom Software Development -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
                     </div>
+                    <h3>Custom Software Development</h3>
+                    <p>Bespoke software, built around your business.</p>
+                    <a href="custom-software-development" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                 </div>
-                <div class="item ">
-                    <img src="images/slide2.jpg">
-                    <div class="banner_text">
-                        <h2>Agile & competitive services</h2>
-                        <p>Indowest United focuses on innovative and practical delivery of services to meet the critical IT missions of its clients.</p>
+
+                <!-- Azure Cloud Solutions & DevOps -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
                     </div>
+                    <h3>Azure Cloud Solutions & DevOps</h3>
+                    <p>Accelerate your cloud journey with confidence.</p>
+                    <a href="azure-cloud-solutions" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                 </div>
-                <div class="item ">
-                    <img src="images/slide3.jpg">
-                    <div class="banner_text">
-                        <h2>Innovative Thinkers</h2>
-                        <p>Our team is differentiated by the imagination, knowledge, and experience across technologies that we bring to each project we handle.</p>
+
+                <!-- AI Research & Consultancy -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Research & Consultancy</h3>
+                    <p>Unlock the power of AI with expert guidance.</p>
+                    <a href="ai-research-consultancy" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Data Collection & Engineering -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Collection & Engineering</h3>
+                    <p>Turn raw data into real value.</p>
+                    <a href="data-collection-engineering" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Project Management & Support -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Project Management & Support</h3>
+                    <p>Reliable delivery. Ongoing support. Peace of mind.</p>
+                    <a href="project-management-support" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Dedicated Outsourced Teams -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Dedicated Outsourced Teams</h3>
+                    <p>Extend your team, without extending overhead.</p>
+                    <a href="dedicated-outsourced-teams" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <!-- How we work -->
+
+
+  <!-- Technologies Section -->
+    <section class="technologies-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technologies</h2>
+                <p class="section-subtitle">
+                    We identify business needs & offer consulting services that cover the complete 
+                    lifecycle of the software from inception to its deployment using various domain 
+                    expertise from different technologies.
+                </p>
+            </div>
+
+            <div class="technologies-container">
+                <div class="technologies-scroll-wrapper">
+                    <div class="technologies-row">
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                            <span>React</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular">
+                            <span>Angular</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                            <span>Node.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" alt="AWS">
+                            <span>AWS</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                            <span>MySQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+                            <span>PHP</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+                            <span>C#</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go">
+                            <span>Go</span>
+                        </div>
                     </div>
                 </div>
             </div>
-            <ol class="carousel-indicators">
-                <li data-target="#home_banner" data-slide-to="0" class="active"></li>
-                <li data-target="#home_banner" data-slide-to="1" class=""></li>
-                <li data-target="#home_banner" data-slide-to="2" class=""></li>
-            </ol>
         </div>
-    </div>
+    </section>
 
-    <div class="fullbody home_services">
-        <div class="fullpage">
-            <h1 class="fullpage wow fadeInUp">Services We Provide</h1>
-            <h3 class="fullpage wow fadeInUp">Indowest United offers an array of services to support your IT goals as you analyze, plan and implement your strategies. Our broad range of technology services offer solutions from small to large projects and short to long-term durations.</h3>
-            <ul class="fullbody hs_list">
-                <li class="wow zoomIn">
-                    <img src="https://www.indowestunited.com/images/icon1.svg" alt="">
-                    <div class="fullbody txt">
-                        <h4>IT Consulting</h4>
-                        <p>In an era of the digital revolution, it has become critical for IT to support new ways of doing business.</p>
-                        <a href="IT-consulting.html">Read More</a>
-                    </div>
-                </li>
-                <li class="wow zoomIn">
-                    <img src="https://www.indowestunited.com/images/icon3.png" alt="">
-                    <div class="fullbody txt">
-                        <h4>Software Development</h4>
-                        <p>Software development always starts with the idea that is explained and described until the development team.</p>
-                        <a href="software-development.html">Read More</a>
-                    </div>
-                </li>
-                <li class="wow zoomIn">
-                    <img src="https://www.indowestunited.com/images/icon2.png" alt="">
-                    <div class="fullbody txt">
-                        <h4>Quality Assurance</h4>
-                        <p>IndoWest IT develops and implements proven<br> processes and management systems.</p>
-                        <a href="quality-assurance.html">Read More</a>
-                    </div>
-                </li>
-            </ul>
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Client Success Story</h2>
+            <p class="section-subtitle">Discover how our partnership drives innovation and growth</p>
         </div>
-    </div>
-    <div class="fullbody home_solutions">
-        <div class="fullpage">
-            <ul class="fullbody">
-                <li>
-                    <div class="fullbody img wow fadeInRight"><img src="https://www.indowestunited.com/images/pic1.jpg" alt=""></div>
-                    <div class="fullbody txt wow fadeInLeft">
-                        <h4><span>Solutions</span>BigData Analytics</h4>
-                        <p>Using Big data analytics, we help businesses to get insights from today’s huge data resources. People, organizations, and machines can now produce massive amounts of data.</p>
-                        <a href="assets/pic1.jpg">Read More</a>
-                    </div>
-                </li>
-                <li>
-                    <div class="fullbody img wow fadeInLeft"><img src="./assets/pic2.jpg" alt=""></div>
-                    <div class="fullbody txt wow fadeInRight">
-                        <h4><span>Solutions</span>Artificial Intelligence</h4>
-                        <p>AI i.e Artificial intelligence is set to be the key source of transformation, disruption, and competitive advantage in today’s fast-changing economy.</p>
-                        <a href="artificial-intelligence.html">Read More</a>
-                    </div>
-                </li>
-                <li>
-                    <div class="fullbody img wow fadeInRight"><img src="./assets/pic3.jpg" alt=""></div>
-                    <div class="fullbody txt wow fadeInLeft">
-                        <h4><span>Solutions</span>Cloud Computing</h4>
-                        <p>Indowest IT has a vast collective experience in forming cloud strategies that have enabled our clients to prioritize a cloud-first approach in order to achieve their business objectives.</p>
-                        <a href="cloud-computing.html">Read More</a>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </div>
 
-    <div class="fullbody home_techs">
-        <div class="fullpage">
-            <h2 class="fullbody wow fadeInUp">Technologies</h2>
-            <h3 class="fullpage wow fadeInUp">We identify business needs & offer consulting services that cover the complete lifecycle of the software from inception to its deployment using various domain expertise from different technologies. </h3>
-            <ul class="fullpage ht_list owl-carousel owl-theme wow fadeInUp">
-                <li><img src="./assets/t3.png" alt=""></li>
-                <li><img src="./assets/t1.jpg" alt=""></li>
-                <li><img src="./assets/t4.jpg" alt=""></li>
-                <li><img src="./assets/t5.jpg" alt=""></li>
-                <li><img src="./assets/t6.jpg" alt=""></li>
-                <li><img src="./assets/t7.jpg" alt=""></li>
-                <li><img src="./assets/t8.jpg" alt=""></li>
-                <li><img src="./assets/t9.jpg" alt=""></li>
-                <li><img src="./assets/t10.jpg" alt=""></li>
-                <li><img src="./assets/t11.jpg" alt=""></li>
-                <li><img src="./assets/t12.jpg" alt=""></li>
-                <li><img src="./assets/t13.jpg" alt=""></li>
-                <li><img src="./assets/t14.jpg" alt=""></li>
-                <li><img src="./assets/t15.jpg" alt=""></li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="fullbody home_testimonials">
-        <div class="fullpage">
-            <div class="fullbody home_title">WHAT OUR CLIENTS SAY</div>
-            <ul class="fullbody owl-carousel owl-theme carousel1">
-                <li>
-                    <div class="fullbody testimonials_box">
-                        <div class="img"><img src="assets/Peter.jpg" alt="" style="height: 100%; width: 133%; margin-left: -10px;"></div>
-                        <div class="fullbody txt">
-                            <p>
-                                We have been working with IndoWest United for more than 4 years, using them for 
-                                the development of a variety of projects. The quality of work and dedication of 
-                                the team has been fantastic, enabling us to try new products and market-test our ideas 
-                                in a fast and efficient way.
-                            </p>
-                            <h5>Peter Hind <span>CEO, RDC, UK</span></h5>
+        <div class="testimonial-layout">
+            <!-- Client Image Side -->
+            <div class="client-side">
+                <div class="client-image-wrapper">
+                    <img src="http://localhost:4200/assets/Peter.jpg" alt="Peter Hind" class="client-image">
+                    <div class="client-badge">
+                        <i class="fas fa-star"></i>
+                        <span>10+ Year Partner</span>
+                    </div>
+                </div>
+                <div class="client-quick-info">
+                    <div class="info-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <span class="info-label">Partnership</span>
+                            <span class="info-value">Since 2015</span>
                         </div>
                     </div>
-                </li>
-                
-            </ul>
+                    <div class="info-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <div>
+                            <span class="info-label">Projects</span>
+                            <span class="info-value">15+ Completed</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-tasks"></i>
+                        <div>
+                            <span class="info-label">Success Rate</span>
+                            <span class="info-value">100% Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial Content Side -->
+            <div class="content-side">
+                <div class="testimonial-main">
+                    <div class="quote-mark">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "We have been working with Indowest United for more than 4 years, using them for
+                        the development of a variety of projects. The quality of work and dedication of
+                        the team has been fantastic, enabling us to try new products and market-test our ideas
+                        in a fast and efficient way."
+                    </blockquote>
+                    
+                    <div class="client-details">
+                        <h3 class="client-name">Peter Hind</h3>
+                        <p class="client-position">Chief Executive Officer</p>
+                        <p class="client-company">RDC - Research & Development Corporation, UK</p>
+                        
+                        <div class="achievement-tags">
+                            <span class="achievement-tag">Product Development</span>
+                            <span class="achievement-tag">Market Testing</span>
+                            <span class="achievement-tag">Fast Delivery</span>
+                        </div>
+                    </div>
+
+                    <!-- Integrated Partnership Highlights -->
+                    <div class="partnership-highlights">
+                        <h4>Key Partnership Benefits</h4>
+                        <div class="highlights-grid">
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Rapid Prototyping</h5>
+                                    <p>Quick iteration and testing</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Innovation Focus</h5>
+                                    <p>Cutting-edge solutions</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Continuous Support</h5>
+                                    <p>Ongoing maintenance</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="highlight-content">
+                                    <h5>Business Growth</h5>
+                                    <p>Scalable solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Integrated Results Showcase -->
+        <!-- <div class="results-showcase">
+            <div class="results-header">
+                <h3>Measurable Results</h3>
+                <p>Tangible outcomes from our partnership</p>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Accelerated Development</h4>
+                        <p>Reduced time-to-market by 40% through efficient execution</p>
+                        <div class="result-metric">40% Faster</div>
+                    </div>
+                </div>
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Quality Assurance</h4>
+                        <p>Zero critical issues in production across all projects</p>
+                        <div class="result-metric">100% Quality</div>
+                    </div>
+                </div>
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Trusted Partnership</h4>
+                        <p>4+ years of continuous collaboration and growth</p>
+                        <div class="result-metric">4+ Years</div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </div>
+</section>
+
+<!-- Our Team Members -->
+ <section class="team-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Meet Our Dedicated Members</h2>
+            <p class="section-subtitle">Get in touch with our expert team for any queries</p>
+        </div>
+
+        <div class="team-grid">
+            <!-- Team Member 1 -->
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="John Smith - CEO">
+                    <div class="team-overlay">
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-content">
+                    <h4 class="team-name">John Smith</h4>
+                    <p class="team-role">Chief Executive Officer</p>
+                    <div class="team-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>john.smith&#64;indowest.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Sarah Johnson - CTO">
+                    <div class="team-overlay">
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-content">
+                    <h4 class="team-name">Sarah Johnson</h4>
+                    <p class="team-role">Chief Technology Officer</p>
+                    <div class="team-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sarah.johnson&#64;indowest.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Mike Wilson - Head of Sales">
+                    <div class="team-overlay">
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-content">
+                    <h4 class="team-name">Mike Wilson</h4>
+                    <p class="team-role">Head of Sales & Business Development</p>
+                    <div class="team-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>mike.wilson&#64;indowest.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Emily Chen - Head of Operations">
+                    <div class="team-overlay">
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-content">
+                    <h4 class="team-name">Emily Chen</h4>
+                    <p class="team-role">Head of Operations</p>
+                    <div class="team-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>emily.chen&#64;indowest.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
+</section>
 
-    
-  
+  </main>
+</body>
 
-
- 
+</html>
